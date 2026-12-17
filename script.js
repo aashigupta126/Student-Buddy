@@ -264,7 +264,7 @@ async function getHint() {
     try {
 
         const response = await fetch(
-            "http://localhost:5000/ask-gemini",
+            "https://student-buddy-backend-99pr.onrender.com/ask-gemini",
             {
                 method: "POST",
                 headers: {
@@ -393,7 +393,7 @@ async function askQuestion() {
     try {
 
         const response = await fetch(
-            "http://localhost:5000/ask-question",
+            "https://student-buddy-backend-99pr.onrender.com/ask-question",
             {
                 method: "POST",
                 headers: {
@@ -478,7 +478,7 @@ analyzeCodeBtn.disabled = true;
 
 try {
 
-    const response = await fetch("http://localhost:5000/debug-code", {
+    const response = await fetch("https://student-buddy-backend-99pr.onrender.com/debug-code", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
