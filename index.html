@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Buddy | AI DSA Mentor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            Student Buddy
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#workspace">Workspace</a>
+        </div>
+
+        <button class="nav-button" id="navStart">
+    Get Started
+</button>
+
+<button class="menu-button" id="historyMenuBtn">
+    ⋮
+</button>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                ✦ YOUR PERSONAL AI DSA MENTOR
+            </div>
+
+            <h1>
+                Don't Just Find
+                <span>Solutions.</span>
+                Learn To Solve.
+            </h1>
+
+            <p>
+                Stuck on a DSA problem?
+                Student Buddy guides you with
+                step-by-step hints without
+                spoiling the entire solution.
+            </p>
+
+            <button class="primary-button" id="heroStart">
+                Start Practising →
+            </button>
+
+            <div class="hero-note">
+                Learn at your own pace. Think independently.
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="visual-card">
+
+                <div class="visual-header">
+                    <span>✦ Student Buddy AI</span>
+                    <span class="online-dot">● Online</span>
+                </div>
+
+                <div class="visual-message">
+                    <p>Need a little help?</p>
+
+                    <div class="sample-hint">
+                        💡 Think about whether a
+                        HashMap could help you
+                        find previously visited values.
+                    </div>
+
+                    <span class="hint-label">
+                        HINT 2 OF 5
+                    </span>
+                </div>
+
+                <div class="visual-footer">
+                    <span>One hint at a time.</span>
+                    <span>✦</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+
+    <section class="features" id="features">
+
+        <div class="section-heading">
+
+            <span class="section-tag">WHY STUDENT BUDDY?</span>
+
+            <h2>Learn DSA the smarter way.</h2>
+
+            <p>
+                Get guidance when you need it,
+                while keeping the thinking yours.
+            </p>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">💡</div>
+                <h3>Progressive Hints</h3>
+                <p>
+                    Receive hints one step at a time
+                    instead of getting the whole solution.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Think Independently</h3>
+                <p>
+                    Develop your problem-solving
+                    skills with guided learning.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⌨️</div>
+                <h3>Code Assistance</h3>
+                <p>
+                    Understand errors and improve
+                    your coding approach.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WORKSPACE SECTION -->
+
+    <section class="workspace" id="workspace">
+
+        <div class="section-heading">
+
+            <span class="section-tag">YOUR PRACTICE SPACE</span>
+
+            <h2>Let's solve something together.</h2>
+
+            <p>
+                Enter your coding problem and
+                start your learning journey.
+            </p>
+
+        </div>
+
+        <div class="workspace-grid">
+
+            <!-- PROBLEM INPUT -->
+
+            <div class="workspace-card">
+
+                <h3>📝 Problem Details</h3>
+
+                <label for="platform">
+                    Select Platform
+                </label>
+
+                <select id="platform">
+
+                    <option value="LeetCode">
+                        LeetCode
+                    </option>
+
+                    <option value="Codeforces">
+                        Codeforces
+                    </option>
+
+                    <option value="Custom">
+                        Custom Problem
+                    </option>
+
+                </select>
+
+                <label for="difficulty">
+    Select Your Level
+</label>
+
+<select id="difficulty">
+    <option value="beginner">Beginner</option>
+    <option value="intermediate">Intermediate</option>
+    <option value="advanced">Advanced</option>
+</select>
+
+                <label for="problemTitle">
+    Problem Title
+</label>
+
+<input
+    type="text"
+    id="problemTitle"
+    placeholder="e.g. Two Sum, Binary Search..."
+>
+                
+                <label for="problem">
+                    Problem Statement
+                </label>
+
+                <textarea
+                    id="problem"
+                    placeholder="Paste your DSA problem statement here..."
+                ></textarea>
+
+                <button class="primary-button full-button"
+                        id="startBtn">
+
+                    Start Solving →
+
+                </button>
+
+            </div>
+
+
+            <!-- AI MENTOR -->
+
+            <div class="workspace-card mentor-card">
+
+                <div class="mentor-heading">
+
+                    <div>
+                        <h3>✦ Your AI Mentor</h3>
+                        <p>Here to guide, not solve.</p>
+                    </div>
+
+                    <span class="mentor-status">
+                        ● Ready
+                    </span>
+
+                </div>
+
+                <div class="hint-area" id="hintBox">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <h3>Your learning journey starts here.</h3>
+
+                    <p>
+                        Enter a problem on the left
+                        and I'll help you approach it
+                        one hint at a time.
+                    </p>
+
+                </div>
+
+                <button class="next-button" id="nextBtn" disabled>
+                    Get First Hint →
+                </button>
+
+                <p class="hint-status" id="status">
+                    Your hints will appear here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DEBUGGING MODE -->
+
+<section class="workspace" id="debugging">
+
+    <div class="section-heading">
+        <span class="section-tag">DEBUG YOUR CODE</span>
+        <h2>Let's find that bug together.</h2>
+        <p>Paste your code and let your AI mentor guide you.</p>
+    </div>
+
+    <div class="workspace-card">
+
+    <h3>💻 Your Code</h3>
+
+    <textarea
+        id="debugCode"
+        placeholder="Paste your code here..."
+        rows="12"
+    ></textarea>
+
+</div>
+
+<div class="workspace-card">
+
+    <h3>⚙️ Programming Language</h3>
+
+    <select id="debugLanguage">
+        <option value="Python">Python</option>
+        <option value="C">C</option>
+        <option value="C++">C++</option>
+        <option value="Java">Java</option>
+        <option value="JavaScript">JavaScript</option>
+    </select>
+
+</div>
+
+<div class="workspace-card">
+
+    <button class="primary-button full-button" id="analyzeCodeBtn">
+        🔍 Analyze My Code →
+    </button>
+
+</div>
+
+<div class="workspace-card" id="debugResult">
+
+    <h3>🤖 AI Code Analysis</h3>
+
+    <p>Your code analysis will appear here.</p>
+
+</div>
+
+</section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>✦ Student Buddy</h3>
+
+        <p>
+            Think. Try. Learn. Repeat.
+        </p>
+
+        <p class="copyright">
+            © 2026 Student Buddy. Built for learners.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
